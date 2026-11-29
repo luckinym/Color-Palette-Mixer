@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="ColorPaletteMixer.vcxproj" />
+  <Project Path="ColorPaletteMixer.vcxproj" Id="02e6495f-f12d-419e-bb56-524ab9e3fbd3" />
 </Solution>
