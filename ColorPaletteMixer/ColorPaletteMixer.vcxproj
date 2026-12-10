@@ -144,6 +144,12 @@
   <ItemGroup>
     <ClCompile Include="ColorMixing.cpp" />
     <ClCompile Include="main.cpp" />
+    <ClCompile Include="RandomPalette.cpp" />
+    <ClCompile Include="PaletteStorage.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="RandomPalette.h" />
+    <ClInclude Include="PaletteStorage.h" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="ColorMixing.h" />
